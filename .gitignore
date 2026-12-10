@@ -1,0 +1,5 @@
+out/
+node_modules/
+.devtools/node_modules/
+best-farming-game-20261210-0800-kit/
+*.tar.gz
